@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankalpa privacy policy</title>
+<meta name="description" content="How the Sankalpa app handles your data: everything stays on your phone.">
+<style>
+  :root { color-scheme: light dark; --bg:#fbf7ef; --ink:#2a2118; --muted:#6b5a45; --line:#e3d6bf; --accent:#9a5b12; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14100c; --ink:#f1e6d2; --muted:#bba98c; --line:#3a2f22; --accent:#e0a64a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 Georgia, "Times New Roman", serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; line-height:1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  em { color: var(--muted); }
+  a { color: var(--accent); }
+  code { font-size: .9em; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sankalpa privacy policy</h1>
+<p><em>Last updated: 12 December 2026</em></p>
+<p>Sankalpa is a habit app that runs entirely on your phone. This policy explains what it reads, why, and what it never does. The app shows the same summary under Settings, How your data is used.</p>
+<p><strong>Contact:</strong> <a href="mailto:ronsolvent@gmail.com">ronsolvent@gmail.com</a></p>
+<h2>1. The short version</h2>
+<ul><li>Sankalpa has <strong>no account and no server</strong>. Your data stays on your phone.</li><li>No ads, no selling or sharing of data, and no tracking across apps or websites.</li><li>You can export everything as a file, or erase everything, from Settings.</li></ul>
+<h2>2. What the app stores on your phone</h2>
+<ul><li><strong>Profile:</strong> the name you give, wake and bed times, answers to the short personality and focus questions, the habits you chose (including smoking, alcohol or caffeine, only if you chose to work on them), and whether devotional lines are on.</li><li><strong>Progress:</strong> quests done, Essence, levels, stats, the flame, collected items, and the evidence each check used (for example a step count or "charging at 10:42 PM"), and, if you answer Diya's yearly questions, the month you last had a dental check-up, health check-up or eye test. Those are only dates you give; no health details are asked or kept.</li><li><strong>Settings:</strong> reminders, voice, the place for sunrise times (a time zone city, or your location rounded to about 10 km if you shared it), the country for crisis support if you chose one, the last feeling you told Diya (a word or two, such as "tired", so she can ask how you are the next day; what you type is not kept), and your wake-anchor code. The anchor is a random QR code, or a one-way hash of an NFC tag's id.</li></ul>
+<p>All of this is kept in the app's private storage. Other apps can't read it. It is never backed up to the cloud. When you set up a new phone directly from your old one (Android 12 and newer, by cable or direct Wi-Fi), Android can copy it across so you don't start over; crash reports stay behind. You can also move it yourself with Export and Import in Settings.</p>
+<h2>3. What the app reads, and why</h2>
+<div class="table"><table><thead><tr><th scope="col">Source</th><th scope="col">When</th><th scope="col">What is read</th><th scope="col">Why</th></tr></thead><tbody><tr><td>Step counter sensor</td><td>After you allow Physical activity</td><td>The phone's running step count</td><td>To check walks and your daily step target</td></tr><tr><td>Charging state</td><td>While the app checks quests</td><td>Plugged in or not, and the time</td><td>The bedtime charger ritual</td></tr><tr><td>Health Connect</td><td>Only if you connect it</td><td>Steps and sleep sessions, read only</td><td>The morning report, step history, and (if you have no wake anchor) checking you woke within your wake window</td></tr><tr><td>Camera, through Google's code scanner</td><td>Only when you scan</td><td>The text in your wake-anchor QR code</td><td>To check you got up and reached the anchor. The app gets only the text, never the image</td></tr><tr><td>NFC</td><td>Only when you tap a tag</td><td>The tag's id, stored as a one-way hash</td><td>Same as above</td></tr><tr><td>Usage access</td><td>Only if you allow it in system settings</td><td>Whether a short-video app was on screen in the 30 minutes before your bedtime; once you start the Screens path, minutes per day in all apps and in short-video apps</td><td>The Quiet Hour and Screens quests. Only daily totals are used; which other apps you use is not kept</td></tr><tr><td>Time zone and country</td><td>Always</td><td>The phone's time zone, and the country its mobile network, SIM or language reports</td><td>Sunrise times for your time zone's main city, and showing the crisis helpline for your country</td></tr><tr><td>Approximate location</td><td>Only if you tap "Use my location" in Settings and allow it</td><td>One location fix, rounded to about 10 km and saved on the phone</td><td>Exact sunrise times. It is read once, never in the background, and never leaves the phone</td></tr></tbody></table></div>
+<p>Health Connect data is used only for the features above. It is never used for advertising, never sold, and never used to decide eligibility for credit, insurance or jobs. It never leaves the phone.</p>
+<h2>4. Notifications</h2>
+<p>If you allow them, Sankalpa shows at most the number of reminders a day you choose (one by default). Each one is about a quest that is still open, and none are sent during your sleep hours. They are created on the phone; there is no push server.</p>
+<h2>5. Crash reports</h2>
+<p>These are off unless you turn them on in Settings. When on, a report is saved on the phone. It holds the time, app version, phone model, Android version and the error, never quests or health data. Nothing is sent automatically. You can share a report yourself from Settings, through the app you choose (for example email). Turning reports off deletes them.</p>
+<h2>6. Feedback and sharing</h2>
+<p><strong>Send feedback</strong> (Settings) opens your own email app with a summary: app version, Android version, phone maker, your level, days practised and, for each habit, its rung and how many of the last 28 days it was done. No name, times or health data. You can read, change or delete it before sending; nothing is sent unless you send it. <strong>Share your week</strong> (on Sundays) and <strong>Share my progress summary</strong> pass the same kind of counts to the app you choose.</p>
+<h2>7. Your choices</h2>
+<ul><li><strong>Export:</strong> Settings, Export my data saves a JSON file with everything the app keeps.</li><li><strong>Import:</strong> Settings, Import my data reads a file you exported and replaces the data on this phone with it. The file is read on the phone; nothing is uploaded.</li><li><strong>Erase:</strong> Settings, Erase everything deletes all data and settings on the phone. Uninstalling the app does the same.</li><li><strong>Health Connect:</strong> you can remove Sankalpa's access at any time in Health Connect's own settings.</li><li><strong>Permissions:</strong> you can turn any permission off in Android settings. The matching quest then becomes one you mark yourself.</li></ul>
+<h2>8. Children</h2>
+<p>Sankalpa is for adults aged 18 and over.</p>
+<h2>9. Changes</h2>
+<p>If this policy changes, the new version will be posted at this address with a new date, and the app will mention it on the next update.</p>
+</main>
+</body>
+</html>
